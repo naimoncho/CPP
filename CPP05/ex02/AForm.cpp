@@ -3,7 +3,7 @@
 /* Orthodox Canonical Class Form */
 AForm::AForm(): name("Default"), target("Default_form"), isSigned(false), signGrade(1), execGrade(1) {}
 
-AForm::AForm( std::string _name, std::string _target, int _signGrade, int _execGrade ): name(_name), target(_target), signGrade(_signGrade), execGrade(_execGrade) {
+AForm::AForm( std::string _name, std::string _target, int _signGrade, int _execGrade ): name(_name), target(_target), isSigned(false), signGrade(_signGrade), execGrade(_execGrade) {
 	if (_signGrade < 1)
 		throw AForm::GradeTooHighException();
 	if (_execGrade < 1)

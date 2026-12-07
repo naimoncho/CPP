@@ -29,6 +29,18 @@ const char* AForm::AlreadySingedException::what() const throw() {
 	return "form is already signed";
 }
 
+const char* AForm::GradeTooHighException::what() const throw() {
+	return "grade too high";
+}
+
+const char* AForm::GradeTooLowException::what() const throw() {
+	return "grade too low";
+}
+
+const char* AForm::FormNotSignedException::what() const throw() {
+	return "form is not signed";
+}
+
 /* Public Methods */
 std::string AForm::getName() const { return this->name; }
 std::string AForm::getTarget() const { return this->target; }

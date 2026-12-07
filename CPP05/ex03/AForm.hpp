@@ -28,19 +28,13 @@ class AForm {
 
 		/* Exceptions */
 		class GradeTooHighException : public std::exception {
-			const char* what() const throw() {
-				return "grade too high";
-			}
+			const char* what() const throw();
 		};
 		class GradeTooLowException : public std::exception {
-			const char* what() const throw() {
-				return "grade too low";
-			}
+			const char* what() const throw();
 		};
 		class FormNotSignedException : public std::exception {
-			const char* what() const throw() {
-				return "form is not signed";
-			}
+			const char* what() const throw();
 		};
 
 		/* Public Methods */
